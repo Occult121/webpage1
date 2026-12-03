@@ -1,0 +1,136 @@
+<html> 
+<head> 
+</head> 
+<body > 
+<marquee behavior ="slide"> <h1><i> DATAWAREHOUSE , DATA MINING </i></h1></marquee> 
+<br> 
+<h2> 
+<nav> 
+<ol type ="1"> 
+<li><a href="#dwh">  DATA WAREHOUSE AND ARCHITECTURE </a></li> 
+<li><a href="#olap"> OLAP </a></li> 
+<li><a href="#data-discretization">  DATA DISCRETIZATION </a></li> 
+<li><a href="#etl"> ETL </a></li> 
+<li><a href="#attributes">ATTRIBUTES </a></li> 
+<li><a href="#spatial">  SPATIAL DATABASES ,TEXT DATABASES </a></li> 
+
+<li><a href="#outliers">  OUTLIERS ANALYSIS </a></li>
+<li><a href="#update">  QUERY , UPDATE -DRIVEN </a></li> 
+<li><a href="#datamining types">  DATA MINING TYPES </a></li> 
+</ol> 
+</nav> <
+</h2> 
+<br> 
+<section id="dwh"  style ="background-color : blue"> 
+<font color ="white">
+A <a target="_blank" href="#datawarehoue"> datawarehouse </a>  or dwh performs query + analysis , the dwh is <br> 
+<ol type="1"> 
+<li> subject -oriented </li> 
+<li> non volatile </li> 
+<li> integrated</li> 
+<li> time variant </li> 
+<li> historical data </li></ol> 
+Advocates business intelligence , some differences between a dwh and OLTP  database : 
+<br> 
+a dwh --- query, analysis , oltp --- transactions processing<br> 
+dwh --- de normalized tables oltp ---- normalized tables <br> 
+dwh ---- historical data oltp --- transient data <br> 
+dwh --- Business inteligence oltp --- index of transactions processing <br> 
+dwh --- slice + dice data oltp --- unlike <br> 
+dwh ----- roll up, drill down oltp ---- unlike <br> 
+dwh--- real -time, federated , distributed oltp --- data marts, etc <br> 
+dwh --- examples erwin , cognos, power builder oltp examples --- data marts , etc <br> 
+OLAP  based on  dwh performs faster data indexing oltp ---unlike <br> 
+a dwh has a 3 -tier layered architecture that has foll layers <br> 
+<ol type ="1"> 
+<li> bottom layer --- centralized RDBMS  servers and MD DBMS  --- parallel processing , improved scalability </li> 
+<li> middle layer --- OLAP  servers </li> 
+<li> top layer --- users programs that interact with OLAP  servers </li> 
+</ol> 
+<br><br> 
+<a target="_blank"  href="https://www.geeksforgeeks.org/dbms/multi-tier-architecture-of-data-warehouse/"><img src="https://media.geeksforgeeks.org/wp-content/uploads/20251028161925525553/other_sources.webp" alt ="g"  width="350"  height ="350"></a> 
+<br> 
+</font> 
+<br>
+</section> 
+<br><br> 
+<section id="olap" style ="background-color :white">
+	OLAP --- query + analysis , faster indexing to precomputed summarized data--- de normalized tables<br> 
+ --- historical data --- operational intelligence ---slice + dice data--- roll up data , drill down --- OLAP  servers ---<br> 
+ ROLAP, MOLAP, HOLAP. ROLAP  more scalable less flexible than MOLAP.  MOLAP  where if numbers of dimensions of data cube > 3 are<br> 
+  poly cubes and storage in  array – multi dimensional storage search engines.MOLAP  less scalable more flexible than ROLAP. HOLAP<br> 
+  include higher scalability of ROLAP +  greater flexibility of MOLAP  servers , OLAP  examples – Erwin ,cognos , power builder etc<br> 
+ OLAP  in conformity of FASMI  principles<br><br> 
+<a target="_blank" href="https://www.geeksforgeeks.org/dbms/types-of-olap-systems-in-dbms/"><img src="https://media.geeksforgeeks.org/wp-content/uploads/20260112165512323696/rdbms.webp" alt ="h"  width ="350"  height ="350"></a> 
+<br>
+
+	Typical OLAP  operations on  multi dimensional databases --- <br> 
+a) roll up --- from  low - high level abstraction in  generalization  <br>
+ b) drill down --- from   high level - low level abstraction in  specialization <br> 
+ c) slice and dice data--- projection operations on  dimensions of data cubes <br>
+ d) pivot data--- rotate and cross-tabulate data , <br>
+e) sort data ,<br> 
+f) select nominal attributes<br><br> 
+</section> 
+<br><br> 
+<section id="data-discretization"  style ="background-color : black"> 
+<font color ="white"> 
+	Data discretization --- a continuous range of attributes in  split ,merge ,concept hierarchy that generates  a hierarchy of attributes, finds use in   dimensional data reduction, data granularity levels 
+</font> 
+<br> 
+</section>
+<br> 
+<section id="etl"  style ="background-color :LightGreen"> 
+<a target="_blank"  href="#ETL">ETL</a> ---  is imp pre processing in  data staging , data acquisition components .<br> 
+initiation  to ETL  is data cleaning that entails noise removal.  Data is then extracted from   dwh ---> a database .<br> 
+ extracted  data is transformed .during load of data the dwh is essentially offline . 3 types of load include --- initial, <br> 
+incremental loads ,full refresh . incremental load where changes occur increment wise and initial load ,where all tables<br> 
+ get a full refresh <br><br> 
+</section>
+<br><br> 
+<section id="attributes" style="background-color :LightBlue"> 
+	Types of <a target="_blank"  href="#attributes"> attributes</a>  --- nominal --- data order is not imp though imp is <br> 
+difference in data  interval s e.gs blood collection units . <br><br> 
+ordinal --- data order is imp though not imp is difference in   data intervals e.gs socio economic status . <br><br> 
+interval --- imp is data order + difference in   data intervals ,<br><br> 
+ ratio --- imp is data order ,difference in  data intervals and a 0.0 where 0.0 =no data e.gs concentration , temperatures in kelvin<br><br> 
+</section> 
+<br><br> 
+<section id="spatial" style ="background-color :white">
+spatial databases are derived from geo spatial  consortium and used to draw 3d geometric shapes, <br> 
+add onto or modify existing 3d geometric shapes, have observer reference and endowed with 3d spatial indexes as HH Code and Z order .<br> 
+ text databases are in word documents and text files and respond to Ad Hoc queries<br><br> 
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwEeDvDsRPbokMqrlznvbqIPx9RpU9FfzY6yXgYFh3jg&s=10" alt="r" width ="350"  height ="350"> 
+<br> 
+</section> 
+<br><br>
+<section id="outliers"  style ="background-color: yellow"> 
+	Where the data has outliers decision tree induction  is used and binary trees are pruned to off set this kind<br> 
+ of data in pre or post pruning wherein post pruned trees are a reliable<br> 
+ example .outliers analysis can include clustering , regression and regression preferred 
+<br> 
+</section> 
+<br><br>
+<section id="update"  style ="background-color : pink"> 
+	Query and update driven --- query --- heterogeneous databases use wrapper and mediators, more costly less scalable , <br> 
+update – heterogeneous databases instead of wrappers or mediators, data stored in  separate warehouses prior to processing ,more <br> 
+scalable less costly <br><br> 
+</section> 
+<br><br> 
+<section id="datamining types" style ="background-color :white" > 
+<iframe width ="500" height ="2000" src="https://www.geeksforgeeks.org/data-science/different-types-of-data-in-data-mining/"></iframe> 
+<br> 
+</section> 
+<br><br> 
+<footer> 
+<h2> website designed by <a href="#RATUL BANERJEE" target="_blank">RATUL BANERJEE </a></h2> 
+<br> 
+</footer> 
+<br> 
+</body> 
+</html> 
+
+
+  
+
+  
